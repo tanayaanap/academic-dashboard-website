@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — UniVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="unv-nav">
+    <div class="nav-inner">
+      <a class="brand" href="dashboard.html">Uni<span>Verse</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="dashboard.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <div class="user-chip">
+          <img src="https://ui-avatars.com/api/?name=U&background=2563eb&color=fff" alt="Profile">
+          <span>Demo Student</span>
+        </div>
+        <a href="profile.html" class="btn btn-outline btn-sm">My Profile</a>
+        <a href="index.html" class="btn btn-amber btn-sm">Logout</a>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="page-body wide">
+
+    <!-- Welcome -->
+    <div style="margin-bottom:32px;">
+      <h1 class="section-title">Welcome back, Demo Student 👋</h1>
+      <p class="section-subtitle">Here's a quick overview of your academic activity.</p>
+    </div>
+
+    <!-- Stat Cards -->
+    <div class="grid-4" style="margin-bottom:36px;">
+
+      <a href="my_courses.html" style="text-decoration:none;">
+        <div class="card card-accent-blue" style="height:100%;">
+          <div class="card-body">
+            <span class="card-icon">📚</span>
+            <div class="card-label">Enrolled</div>
+            <div class="card-title">My Courses</div>
+            <p class="card-text">4 active courses this semester</p>
+          </div>
+        </div>
+      </a>
+
+      <div class="card card-accent-green" style="height:100%;">
+        <div class="card-body">
+          <span class="card-icon">📈</span>
+          <div class="card-label">Academics</div>
+          <div class="card-title">GPA / Results</div>
+          <p class="card-text">Current CGPA: <strong style="color:var(--success)">8.1</strong></p>
+        </div>
+      </div>
+
+      <div class="card card-accent-amber" style="height:100%;">
+        <div class="card-body">
+          <span class="card-icon">💼</span>
+          <div class="card-label">Opportunities</div>
+          <div class="card-title">Internship Cell</div>
+          <p class="card-text">3 open positions available</p>
+        </div>
+      </div>
+
+      <a href="courses.html" style="text-decoration:none;">
+        <div class="card card-accent-red" style="height:100%;">
+          <div class="card-body">
+            <span class="card-icon">📘</span>
+            <div class="card-label">Browse</div>
+            <div class="card-title">Enroll in Courses</div>
+            <p class="card-text">Discover & join new courses</p>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- Quick Links -->
+    <div style="margin-bottom:12px;">
+      <h2 class="section-title" style="font-size:1.2rem; margin-bottom:16px;">Quick Actions</h2>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="courses.html" class="btn btn-primary">📘 Browse Courses</a>
+        <a href="my_courses.html" class="btn btn-outline-dark">🎓 My Courses</a>
+        <a href="profile.html" class="btn btn-outline-dark">👤 Edit Profile</a>
+        <a href="contact.html" class="btn btn-outline-dark">✉️ Contact Support</a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="unv-footer">
+    &copy; 2025 UniVerse Student Portal. All rights reserved.
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const links  = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  </script>
+</body>
+</html>

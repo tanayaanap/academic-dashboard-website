@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — UniVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="unv-nav">
+    <div class="nav-inner">
+      <a class="brand" href="dashboard.html">Uni<span>Verse</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="dashboard.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="index.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="page-hero">
+    <h1>Contact Support</h1>
+    <p>Got a question or issue? Our student support team is here to help.</p>
+    <div class="amber-bar"></div>
+  </div>
+
+  <main class="page-body narrow">
+
+    <div class="form-card" style="margin-top:0;">
+      <form>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" class="form-control" placeholder="e.g. Tanaya Anap">
+        </div>
+        <div class="form-group">
+          <label>Your Email</label>
+          <input type="email" class="form-control" placeholder="yourname@college.edu">
+        </div>
+        <div class="form-group">
+          <label>Your Query</label>
+          <textarea class="form-control" rows="5" placeholder="Describe your issue or question..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Submit Query</button>
+      </form>
+    </div>
+
+    <!-- Info cards below -->
+    <div class="grid-2" style="margin-top:28px;">
+      <div class="card">
+        <div class="card-body">
+          <span class="card-icon">📧</span>
+          <div class="card-title">Email Us</div>
+          <p class="card-text">support@universe.edu<br>Response within 24 hours.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <span class="card-icon">📞</span>
+          <div class="card-title">Call Us</div>
+          <p class="card-text">+91 93878 26478<br>Mon – Fri, 9 AM to 5 PM</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="unv-footer">
+    &copy; 2025 UniVerse Student Portal. All rights reserved.
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const links  = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  </script>
+</body>
+</html>

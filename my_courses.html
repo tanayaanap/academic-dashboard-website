@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Courses — UniVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="unv-nav">
+    <div class="nav-inner">
+      <a class="brand" href="dashboard.html">Uni<span>Verse</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="dashboard.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="user-chip">
+          <img src="https://ui-avatars.com/api/?name=Tanaya+Anap&background=2563eb&color=fff" alt="Profile">
+          <span>Tanaya Anap</span>
+        </div>
+        <a href="index.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="page-body wide">
+
+    <a href="dashboard.html" class="back-link">← Back to Dashboard</a>
+
+    <h1 class="section-title">🎓 My Enrolled Courses</h1>
+    <p class="section-subtitle">Courses you are currently enrolled in this semester.</p>
+
+    <div class="grid-3">
+
+      <div class="card card-accent-blue">
+        <div class="card-body">
+          <span class="badge badge-blue" style="margin-bottom:12px;">CS202</span>
+          <div class="card-title">Data Structures & Algorithms</div>
+          <p class="card-text">Arrays, linked lists, trees, graphs, sorting, and searching algorithms with complexity analysis.</p>
+        </div>
+      </div>
+
+      <div class="card card-accent-blue">
+        <div class="card-body">
+          <span class="badge badge-blue" style="margin-bottom:12px;">CS410</span>
+          <div class="card-title">Web Development</div>
+          <p class="card-text">HTML, CSS, JavaScript, responsive design, and an introduction to modern frameworks.</p>
+        </div>
+      </div>
+
+      <div class="card card-accent-blue">
+        <div class="card-body">
+          <span class="badge badge-blue" style="margin-bottom:12px;">CS305</span>
+          <div class="card-title">Database Management Systems</div>
+          <p class="card-text">Relational databases, SQL queries, normalization, and transaction management.</p>
+        </div>
+      </div>
+
+      <div class="card card-accent-blue">
+        <div class="card-body">
+          <span class="badge badge-blue" style="margin-bottom:12px;">CS101</span>
+          <div class="card-title">Introduction to Programming</div>
+          <p class="card-text">Fundamentals of programming using Python. Variables, loops, functions, and basic data structures.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:28px;">
+      <a href="courses.html" class="btn btn-primary">Browse More Courses</a>
+    </div>
+
+  </main>
+
+  <footer class="unv-footer">
+    &copy; 2025 UniVerse Student Portal. All rights reserved.
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const links  = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  </script>
+</body>
+</html>

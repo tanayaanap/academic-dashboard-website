@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us — UniVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="unv-nav">
+    <div class="nav-inner">
+      <a class="brand" href="dashboard.html">Uni<span>Verse</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="dashboard.html">Home</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="index.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="page-hero">
+    <h1>About UniVerse</h1>
+    <p>A smart student portal designed to help college students manage academics, projects, internships, and skill-building — all in one place.</p>
+    <div class="amber-bar"></div>
+  </div>
+
+  <!-- CONTENT -->
+  <main class="page-body wide">
+
+    <div class="grid-3" style="margin-top: 8px;">
+
+      <div class="card card-accent-blue">
+        <div class="card-body" style="text-align:center;">
+          <span class="card-icon">🎯</span>
+          <div class="card-title">Our Mission</div>
+          <p class="card-text">To simplify college life by providing a centralized platform for academic updates, training, and development resources.</p>
+        </div>
+      </div>
+
+      <div class="card card-accent-green">
+        <div class="card-body" style="text-align:center;">
+          <span class="card-icon">🌱</span>
+          <div class="card-title">Our Vision</div>
+          <p class="card-text">Empower every student to become industry-ready by bridging the gap between curriculum and career skills.</p>
+        </div>
+      </div>
+
+      <div class="card card-accent-amber">
+        <div class="card-body" style="text-align:center;">
+          <span class="card-icon">💡</span>
+          <div class="card-title">Our Values</div>
+          <p class="card-text">Innovation, accessibility, and student empowerment are at the heart of everything we build.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Stats row -->
+    <div style="margin-top:40px; background:var(--navy); border-radius:var(--radius); padding:32px; display:grid; grid-template-columns:repeat(3,1fr); gap:20px; text-align:center;">
+      <div>
+        <div style="font-family:var(--font-display); font-size:2.2rem; color:var(--amber); font-weight:800;">1200+</div>
+        <div style="color:rgba(255,255,255,0.65); font-size:0.88rem; margin-top:4px;">Students Enrolled</div>
+      </div>
+      <div>
+        <div style="font-family:var(--font-display); font-size:2.2rem; color:var(--amber); font-weight:800;">80+</div>
+        <div style="color:rgba(255,255,255,0.65); font-size:0.88rem; margin-top:4px;">Courses Available</div>
+      </div>
+      <div>
+        <div style="font-family:var(--font-display); font-size:2.2rem; color:var(--amber); font-weight:800;">95%</div>
+        <div style="color:rgba(255,255,255,0.65); font-size:0.88rem; margin-top:4px;">Placement Rate</div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="unv-footer">
+    &copy; 2025 UniVerse Student Portal. All rights reserved.
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const links  = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  </script>
+</body>
+</html>
